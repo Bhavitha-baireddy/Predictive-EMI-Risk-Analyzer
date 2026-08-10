@@ -1,0 +1,6 @@
+{
+    "model": "XGBoost",
+    "selection_metric": "r2",
+    "score": 0.9924031369803107,
+    "target": "max_monthly_emi"
+}

@@ -1,0 +1,11 @@
+{
+    "model": "XGBoost",
+    "selection_metric": "macro_f1",
+    "score": 0.8584418164017237,
+    "target": "emi_eligibility",
+    "classes": [
+        "Eligible",
+        "High_Risk",
+        "Not_Eligible"
+    ]
+}
